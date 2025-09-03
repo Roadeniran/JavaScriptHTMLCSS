@@ -1,0 +1,47 @@
+
+     body {
+        line-height: 20px;
+        margin: 15px 10px;
+        width: 300px;
+      }
+      .Tahoma-font{
+        background-color: white;
+        color:black;
+        font-family: Roboto;
+        font-size: 20px;
+        font-weight: bold;
+      }
+      .Arial-font{
+        background-color: white;
+        color:black;
+        font-family: Arial;
+        font-size: 24px;
+        font-weight: bolder;
+        text-align: justify;
+      }
+      .Sales-style{
+        background-color: white;
+        color: red;
+        font-family: Arial;
+        font-size: 15px;
+        font-weight: lighter;
+        font-style: italic;
+      }
+      .Get-button {
+        background-color: #3d8221d1;
+        color: white;
+        border: none;
+        border-radius: 4px;
+        padding: 10px 20px;
+        font-family: Verdana;
+        font-size: 10px; 
+        cursor: pointer;
+        text-align: center;
+        transition: font-size 0.2s, background-color 0.2s, box-shadow 0.2s;
+      }
+      .Get-button:hover {
+        background-color: #2a5e15a1;
+        font-size: 11px;
+        box-shadow: 2px 2px 2px rgb(64, 71, 87);
+      }
+  

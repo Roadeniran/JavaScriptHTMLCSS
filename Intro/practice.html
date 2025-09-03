@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Practice</title>
+  </head>
+  <body>
+    <button onclick="showQty()">Show Quantity</button>
+    <button onclick="addtoCart()">Add to Cart</button>
+    <button onclick="plusTwo()">+ 2</button>
+    <button onclick="plusThree()">+ 3</button>
+    <button onclick="reset()">Reset</button>
+    <script>
+      let quantity = 0;
+      function showQty() {
+        console.log("Cart Quantity: " + quantity);
+      }
+      function addtoCart() {
+        quantity += 1;
+        console.log("Added to cart. New Quantity: " + quantity);
+      }
+      function plusTwo() {
+        quantity += 2;
+        console.log("Added 2 to cart. New Quantity: " + quantity);
+      }
+      function plusThree() {
+        quantity += 3;
+        console.log("Added 3 to cart. New Quantity: " + quantity);
+      }
+      function reset() {
+        quantity = 0;
+        console.log("Cart reset. Quantity: " + quantity);
+      }
+    </script>
+  </body>
+</html>

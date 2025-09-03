@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Object Module</title>
+  </head>
+  <body>
+    <h1>Object Module</h1>
+    <p>This is the object module HTML file.</p>
+    <script>
+      const product = {
+        name: "Gadget",
+        price: 99.99,
+        description: "A useful gadget."
+      };
+      console.log(product);
+      jsonFile = JSON.stringify(product);
+      console.log(jsonFile);
+      const parsedProduct = JSON.parse(jsonFile);
+      console.log(parsedProduct);
+    </script>
+  </body>
+</html>

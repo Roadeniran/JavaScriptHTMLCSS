@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <link rel="stylesheet" href="../styles.css">
+    <style>
+      body {
+        background-color: #000000e8;
+        color: #fff;
+        font-family: Arial, sans-serif;
+      
+      }
+      button {
+        background-color: #333;
+        color: #fff;
+        font-weight: bold;
+        border: none;
+        padding: 15px;
+        font-size: 18px;
+        border-radius: 50%;
+        cursor: pointer;
+        width: 60px;
+        height: 60px;
+      }
+      button:active {
+        background-color: #555;
+      }
+      .orangeButton {
+        background-color: rgb(228, 127, 11);
+        color: white;
+      }
+      .greyButton {
+        background-color: #615e5e;
+        color: white;
+        
+      }
+      .screen {
+        display: grid;
+        background-color: #000;
+        grid-template-columns: repeat(4, 1fr);
+        padding: 10px;
+        gap: 5px;
+        border-radius: 10px;
+        width: 260px;
+        justify-content: center;
+        align-items: center;
+     
+        margin-top: 0px;
+      }
+      
+      .display {
+        margin-bottom: 0px;
+        width: 270px; height:150px; font-size: 50px; background-color: #000; color: #fff; border: none; padding-right: 10px;
+        padding-bottom: 0;
+        text-align: end;
+      }
+      #container {
+        display: grid;
+        background-color: #000;
+        justify-content: center;
+        align-items: center;
+        width: 270px;
+        margin: 50px auto;
+       
+      }
+    </style>
+    </head>
+<body>
+  <div id="container">
+   <input type="text" value="0" readonly class="display" >
+   <div class="screen">
+    <button class="greyButton">AC</button>
+    <button class="greyButton">&PlusMinus;</button>
+    <button class="greyButton">%</button>
+    <button class="orangeButton">&divide</button>
+    <button>7</button>
+    <button>8</button>
+    <button>9</button>
+    <button class="orangeButton">&times</button>
+    <button>4</button>
+    <button>5</button>
+    <button>6</button>
+    <button class="orangeButton">-</button>
+    <button>1</button>
+    <button>2</button>
+    <button>3</button>
+    <button class="orangeButton">&plus;</button>
+    <button>&#926;</button>
+    <button>0</button>
+    <button>.</button>
+    <button class="orangeButton">=</button>
+  </div>
+  </div>
+</body>
+</html>
